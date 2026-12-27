@@ -1,0 +1,25 @@
+{
+  "name": "siyuan-multi-daily",
+  "version": "0.6.1",
+  "type": "module",
+  "description": "Run multiple SiYuan diary notebooks side by side with separate daily, weekly and yearly notes, templates and automatic opening; Sundays use the corresponding weekly note instead of a separate daily note.",
+  "author": "Z",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development VITE_SOURCEMAP=inline vite build --watch",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "test": "node --test tests/period.test.mjs",
+    "build": "node ./scripts/clean.js && cross-env NODE_ENV=production vite build"
+  },
+  "devDependencies": {
+    "@types/node": "^26.4.0",
+    "cross-env": "^10.1.0",
+    "siyuan": "1.2.9",
+    "typescript": "^6.0.3",
+    "vite": "^8.2.4",
+    "vite-plugin-static-copy": "^4.1.1"
+  }
+}

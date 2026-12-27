@@ -1,0 +1,45 @@
+{
+  "name": "siyuan-multi-daily",
+  "author": "Z",
+  "url": "https://github.com/Fly1018/siyuan-multi-daily",
+  "version": "0.6.1",
+  "minAppVersion": "3.9.0",
+  "backends": [
+    "all"
+  ],
+  "frontends": [
+    "desktop",
+    "desktop-window",
+    "browser-desktop"
+  ],
+  "disabledInPublish": true,
+  "displayName": {
+    "default": "Multi Daily",
+    "zh-CN": "多日记本"
+  },
+  "description": {
+    "default": "Use several notebooks as diaries with separate daily, weekly and yearly templates, per-period quiet creation or tab opening, and backfill for any date or period. On Sundays the weekly note replaces the daily note.",
+    "zh-CN": "让多个笔记本同时充当日记本：分别设置日记、周记、年记模板与周期变量，按周期选择静默创建或打开，还能补记任意日期和周期。周日由周记代替日记，不再另外生成周日日记。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "keywords": [
+    "daily note",
+    "daily notes",
+    "journal",
+    "diary",
+    "多日记本",
+    "多个日记本",
+    "周记",
+    "年记",
+    "日记",
+    "自动打开"
+  ],
+  "funding": {
+    "custom": []
+  }
+}
